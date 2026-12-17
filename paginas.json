@@ -1,0 +1,229 @@
+{
+  "repo": "curriculumontwikkeling",
+  "pages": [
+    {
+      "id": "startpagina",
+      "title": "Curriculumontwikkeling HBO",
+      "label": "Startpagina",
+      "icon": "assets/navigatie/site-module.webp",
+      "topics": [
+        {
+          "href": "#thema-1-curriculum-in-context-macro-meso-en-micro",
+          "label": "Thema 1 – Curriculum in context: macro, meso en micro",
+          "icon": "assets/navigatie/site-thema-1.webp"
+        },
+        {
+          "href": "#thema-2-van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties",
+          "label": "Thema 2 – Van leerresultaten naar kerntaken, deeltaken en prestaties",
+          "icon": "assets/navigatie/site-thema-2-detail.webp"
+        },
+        {
+          "href": "#thema-3-van-prestaties-naar-prestatie-indicatoren",
+          "label": "Thema 3 – Van prestaties naar prestatie-indicatoren",
+          "icon": "assets/navigatie/site-thema-3-detail.webp"
+        },
+        {
+          "href": "#thema-4-van-prestatie-indicatoren-naar-toetsing-en-beoordeling",
+          "label": "Thema 4 – Van prestatie-indicatoren naar toetsing en beoordeling",
+          "icon": "assets/navigatie/site-thema-4-detail.webp"
+        },
+        {
+          "href": "#thema-5-van-toetsing-naar-samenhangend-curriculumontwerp",
+          "label": "Thema 5 – Van toetsing naar samenhangend curriculumontwerp",
+          "icon": "assets/navigatie/site-thema-5-detail.webp"
+        },
+        {
+          "href": "#thema-6-van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit",
+          "label": "Thema 6 – Van curriculumontwerp naar cursus en onderwijsactiviteit",
+          "icon": "assets/navigatie/site-thema-6.webp"
+        },
+        {
+          "href": "#thema-7-van-curriculum-naar-verantwoording-en-borging",
+          "label": "Thema 7 – Van curriculum naar verantwoording en borging",
+          "icon": "assets/navigatie/site-module.webp"
+        }
+      ]
+    },
+    {
+      "id": "curriculum-in-context-macro-meso-en-micro",
+      "title": "Curriculum in context: macro, meso en micro",
+      "label": "Curriculum in context: macro, meso en micro",
+      "icon": "assets/navigatie/site-thema-1.webp",
+      "topics": [
+        {
+          "href": "#macro-meso-en-micro-de-basis-van-curriculumontwerp",
+          "label": "Macro, meso en micro: de basis van curriculumontwerp",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#het-landelijk-opleidingsprofiel-als-uitgangspunt",
+          "label": "Het landelijk opleidingsprofiel als uitgangspunt",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#opleidingsvisie-en-instellingsvisie-als-richtinggevers",
+          "label": "Opleidingsvisie en instellingsvisie als richtinggevers",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#hoe-toe-te-passen-in-het-onderwijs",
+          "label": "Hoe toe te passen in het onderwijs",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#opdracht",
+          "label": "Opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        }
+      ]
+    },
+    {
+      "id": "van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties",
+      "title": "Van leerresultaten naar kerntaken, deeltaken en prestaties",
+      "label": "Van leerresultaten naar kerntaken, deeltaken en prestaties",
+      "icon": "assets/navigatie/site-thema-2-detail.webp",
+      "topics": [
+        {
+          "href": "#van-leerresultaten-naar-beroepshandelen",
+          "label": "Van leerresultaten naar beroepshandelen",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#structuur-aanbrengen-kerntaken-deeltaken-en-prestaties",
+          "label": "Structuur aanbrengen: kerntaken, deeltaken en prestaties",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#van-abstract-naar-observeerbaar-gedrag",
+          "label": "Van abstract naar observeerbaar gedrag",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#hoe-toe-te-passen-in-het-onderwijs",
+          "label": "Hoe toe te passen in het onderwijs",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#opdracht",
+          "label": "Opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        }
+      ]
+    },
+    {
+      "id": "van-prestaties-naar-prestatie-indicatoren",
+      "title": "Van prestaties naar prestatie indicatoren",
+      "label": "Van prestaties naar prestatie indicatoren",
+      "icon": "assets/navigatie/site-thema-3-detail.webp",
+      "topics": [
+        {
+          "href": "#wat-prestatie-indicatoren-zichtbaar-maken",
+          "label": "Wat prestatie-indicatoren zichtbaar maken",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#van-abstract-naar-concreet-gedrag",
+          "label": "Van abstract naar concreet gedrag",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#de-invloed-van-boksa-op-prestatie-indicatoren",
+          "label": "De invloed van BOKSA op prestatie-indicatoren",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#niveau-zichtbaar-maken-in-gedrag",
+          "label": "Niveau zichtbaar maken in gedrag",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#hoe-toe-te-passen-in-het-onderwijs",
+          "label": "Hoe toe te passen in het onderwijs",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#opdracht",
+          "label": "Opdracht",
+          "icon": "assets/navigatie/prompts-les.webp"
+        }
+      ]
+    },
+    {
+      "id": "van-prestatie-indicatoren-naar-toetsing-en-beoordeling",
+      "title": "Van prestatie-indicatoren naar toetsing en beoordeling",
+      "label": "Van prestatie-indicatoren naar toetsing en beoordeling",
+      "icon": "assets/navigatie/site-thema-4-detail.webp",
+      "topics": [
+        {
+          "href": "#prestatie-indicatoren-voor-dit-thema",
+          "label": "Prestatie-indicatoren (voor dit thema)",
+          "icon": "assets/navigatie/prompts-doelen.webp"
+        },
+        {
+          "href": "#hoe-toe-te-passen-in-het-onderwijs",
+          "label": "Hoe toe te passen in het onderwijs",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#formatieve-toets",
+          "label": "Formatieve toets",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    },
+    {
+      "id": "van-prestaties-naar-samenhangend-curriculumontwerp",
+      "title": "Van prestaties naar samenhangend curriculumontwerp",
+      "label": "Van prestaties naar samenhangend curriculumontwerp",
+      "icon": "assets/navigatie/site-thema-5-detail.webp",
+      "topics": [
+        {
+          "href": "#hoe-toe-te-passen-in-het-onderwijs",
+          "label": "Hoe toe te passen in het onderwijs",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#formatieve-toets",
+          "label": "Formatieve toets",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    },
+    {
+      "id": "van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit",
+      "title": "Van curriculumontwerp naar cursus en onderwijsactiviteit",
+      "label": "Van curriculumontwerp naar cursus en onderwijsactiviteit",
+      "icon": "assets/navigatie/site-thema-6.webp",
+      "topics": [
+        {
+          "href": "#hoe-toe-te-passen-in-het-onderwijs",
+          "label": "Hoe toe te passen in het onderwijs",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#formatieve-toets",
+          "label": "Formatieve toets",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    },
+    {
+      "id": "van-curriculum-naar-verantwoording-en-borging",
+      "title": "Van curriculum naar verantwoording en borging",
+      "label": "Van curriculum naar verantwoording en borging",
+      "icon": "assets/navigatie/site-module.webp",
+      "topics": [
+        {
+          "href": "#hoe-toe-te-passen-in-het-onderwijs",
+          "label": "Hoe toe te passen in het onderwijs",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#formatieve-toets",
+          "label": "Formatieve toets",
+          "icon": "assets/navigatie/prompts-toetsing.webp"
+        }
+      ]
+    }
+  ]
+}

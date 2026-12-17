@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Van leerresultaten naar kerntaken, deeltaken en prestaties"
-nav_label: "Van leerresultaten naar kerntaken, deeltaken en prestaties"
-permalink: "/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties/index.html"
-order: 3
-icon: "/assets/navigatie/site-thema-2-detail.webp"
-topics: [{"href": "#van-leerresultaten-naar-beroepshandelen", "label": "Van leerresultaten naar beroepshandelen", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown"}, {"href": "#structuur-aanbrengen-kerntaken-deeltaken-en-prestaties", "label": "Structuur aanbrengen: kerntaken, deeltaken en prestaties", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown"}, {"href": "#van-abstract-naar-observeerbaar-gedrag", "label": "Van abstract naar observeerbaar gedrag", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown"}, {"href": "#hoe-toe-te-passen-in-het-onderwijs", "label": "Hoe toe te passen in het onderwijs", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown"}, {"href": "#opdracht", "label": "Opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown"}]
----
-
 <span id="h.ynzt35k6738k"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-2-detail.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.md" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-2-detail.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.pqzdidqpip9j"></span>
 

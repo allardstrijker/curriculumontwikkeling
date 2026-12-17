@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Van curriculumontwerp naar cursus en onderwijsactiviteit"
-nav_label: "Van curriculumontwerp naar cursus en onderwijsactiviteit"
-permalink: "/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit/index.html"
-order: 7
-icon: "/assets/navigatie/site-thema-6.webp"
-topics: [{"href": "#hoe-toe-te-passen-in-het-onderwijs", "label": "Hoe toe te passen in het onderwijs", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit.markdown"}, {"href": "#formatieve-toets", "label": "Formatieve toets", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit.markdown"}]
----
-
 <span id="h.keibko8wjvmk"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit.markdown" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-6.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit.md" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-6.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.bwn1chmw9pef"></span>
 

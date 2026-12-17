@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Van prestaties naar prestatie indicatoren"
-nav_label: "Van prestaties naar prestatie indicatoren"
-permalink: "/van-prestaties-naar-prestatie-indicatoren/index.html"
-order: 4
-icon: "/assets/navigatie/site-thema-3-detail.webp"
-topics: [{"href": "#wat-prestatie-indicatoren-zichtbaar-maken", "label": "Wat prestatie-indicatoren zichtbaar maken", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/van-prestaties-naar-prestatie-indicatoren.markdown"}, {"href": "#van-abstract-naar-concreet-gedrag", "label": "Van abstract naar concreet gedrag", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-prestaties-naar-prestatie-indicatoren.markdown"}, {"href": "#de-invloed-van-boksa-op-prestatie-indicatoren", "label": "De invloed van BOKSA op prestatie-indicatoren", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/van-prestaties-naar-prestatie-indicatoren.markdown"}, {"href": "#niveau-zichtbaar-maken-in-gedrag", "label": "Niveau zichtbaar maken in gedrag", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-prestaties-naar-prestatie-indicatoren.markdown"}, {"href": "#hoe-toe-te-passen-in-het-onderwijs", "label": "Hoe toe te passen in het onderwijs", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-prestaties-naar-prestatie-indicatoren.markdown"}, {"href": "#opdracht", "label": "Opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/van-prestaties-naar-prestatie-indicatoren.markdown"}]
----
-
 <span id="h.sx1w27hiwo5e"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-prestatie-indicatoren.markdown" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-3-detail.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-prestatie-indicatoren.md" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-3-detail.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.p1gjbhm8d8s6"></span>
 

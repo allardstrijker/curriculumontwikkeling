@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Van prestatie-indicatoren naar toetsing en beoordeling"
-nav_label: "Van prestatie-indicatoren naar toetsing en beoordeling"
-permalink: "/van-prestatie-indicatoren-naar-toetsing-en-beoordeling/index.html"
-order: 5
-icon: "/assets/navigatie/site-thema-4-detail.webp"
-topics: [{"href": "#prestatie-indicatoren-voor-dit-thema", "label": "Prestatie-indicatoren (voor dit thema)", "icon": "/assets/navigatie/prompts-doelen.webp", "source": "content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.markdown"}, {"href": "#hoe-toe-te-passen-in-het-onderwijs", "label": "Hoe toe te passen in het onderwijs", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.markdown"}, {"href": "#formatieve-toets", "label": "Formatieve toets", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.markdown"}]
----
-
 <span id="h.aljm64xs4mam"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.markdown" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-4-detail.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.md" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-4-detail.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.jewlbnl8cjsw"></span>
 

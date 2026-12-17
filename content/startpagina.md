@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Curriculumontwikkeling HBO"
-nav_label: "Startpagina"
-permalink: "/index.html"
-order: 1
-icon: "/assets/navigatie/site-module.webp"
-topics: [{"href": "#thema-1-curriculum-in-context-macro-meso-en-micro", "label": "Thema 1 – Curriculum in context: macro, meso en micro", "icon": "/assets/navigatie/site-thema-1.webp", "source": "content/curriculum-in-context-macro-meso-en-micro.markdown"}, {"href": "#thema-2-van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties", "label": "Thema 2 – Van leerresultaten naar kerntaken, deeltaken en prestaties", "icon": "/assets/navigatie/site-thema-2-detail.webp", "source": "content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown"}, {"href": "#thema-3-van-prestaties-naar-prestatie-indicatoren", "label": "Thema 3 – Van prestaties naar prestatie-indicatoren", "icon": "/assets/navigatie/site-thema-3-detail.webp", "source": "content/van-prestaties-naar-prestatie-indicatoren.markdown"}, {"href": "#thema-4-van-prestatie-indicatoren-naar-toetsing-en-beoordeling", "label": "Thema 4 – Van prestatie-indicatoren naar toetsing en beoordeling", "icon": "/assets/navigatie/site-thema-4-detail.webp", "source": "content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.markdown"}, {"href": "#thema-5-van-toetsing-naar-samenhangend-curriculumontwerp", "label": "Thema 5 – Van toetsing naar samenhangend curriculumontwerp", "icon": "/assets/navigatie/site-thema-5-detail.webp", "source": "content/van-prestaties-naar-samenhangend-curriculumontwerp.markdown"}, {"href": "#thema-6-van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit", "label": "Thema 6 – Van curriculumontwerp naar cursus en onderwijsactiviteit", "icon": "/assets/navigatie/site-thema-6.webp", "source": "content/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit.markdown"}, {"href": "#thema-7-van-curriculum-naar-verantwoording-en-borging", "label": "Thema 7 – Van curriculum naar verantwoording en borging", "icon": "/assets/navigatie/site-module.webp", "source": "content/van-curriculum-naar-verantwoording-en-borging.markdown"}]
----
-
 <span id="h.3s1mjbrm6di7"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/startpagina.markdown" aria-label="Bewerk Achtergrond en doel van de module in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/module.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/startpagina.md" aria-label="Bewerk Achtergrond en doel van de module in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/module.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.2u7hoeroyoav"></span>
 
@@ -40,15 +30,15 @@ De module sluit aan bij de eisen van de Nederlands-Vlaamse Accreditatieorganisat
 
 De module is opgebouwd als een doorlopende leerlijn waarin elke stap voortbouwt op de vorige. De structuur volgt de logica van curriculumontwikkeling: van context en doelen naar concretisering, toetsing, samenhang, uitvoering en verantwoording.
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/curriculum-in-context-macro-meso-en-micro.markdown" aria-label="Bewerk Thema 1 – Curriculum in context: macro, meso en micro in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-1.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/curriculum-in-context-macro-meso-en-micro.md" aria-label="Bewerk Thema 1 – Curriculum in context: macro, meso en micro in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-1.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.jy4j5444xjlo"></span>
 
-## [Thema 1 – Curriculum in context: macro, meso en micro](<curriculum-in-context-macro-meso-en-micro/>) {#thema-1-curriculum-in-context-macro-meso-en-micro}
+## [Thema 1 – Curriculum in context: macro, meso en micro](<?pagina=curriculum-in-context-macro-meso-en-micro>) {#thema-1-curriculum-in-context-macro-meso-en-micro}
 
 Dit thema beschrijft de context waarin curriculumontwikkeling plaatsvindt. Het maakt duidelijk dat curriculumkeuzes niet op cursusniveau beginnen, maar voortkomen uit landelijke kaders, opleidingsprofielen en instellingsbeleid. De relatie tussen macro, meso en micro wordt hier expliciet gemaakt. Dit vormt de basis voor alle vervolgstappen.
 
@@ -67,15 +57,15 @@ Dit thema beschrijft de context waarin curriculumontwikkeling plaatsvindt. Het m
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.markdown" aria-label="Bewerk Thema 2 – Van leerresultaten naar kerntaken, deeltaken en prestaties in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-2.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties.md" aria-label="Bewerk Thema 2 – Van leerresultaten naar kerntaken, deeltaken en prestaties in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-2.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.jlbtmdwrtid0"></span>
 
-## [Thema 2 – Van leerresultaten naar kerntaken, deeltaken en prestaties](<van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties/>) {#thema-2-van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties}
+## [Thema 2 – Van leerresultaten naar kerntaken, deeltaken en prestaties](<?pagina=van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties>) {#thema-2-van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties}
 
 In dit thema worden abstracte leerresultaten vertaald naar concreet beroepshandelen. Het onderscheid tussen kerntaken, deeltaken en prestaties zorgt voor structuur en overzicht.
 
@@ -93,15 +83,15 @@ In dit thema worden abstracte leerresultaten vertaald naar concreet beroepshande
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-prestatie-indicatoren.markdown" aria-label="Bewerk Thema 3 – Van prestaties naar prestatie-indicatoren in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-3.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-prestatie-indicatoren.md" aria-label="Bewerk Thema 3 – Van prestaties naar prestatie-indicatoren in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-3.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.yk439mn9o7zx"></span>
 
-## [Thema 3 – Van prestaties naar prestatie-indicatoren](<van-prestaties-naar-prestatie-indicatoren/>) {#thema-3-van-prestaties-naar-prestatie-indicatoren}
+## [Thema 3 – Van prestaties naar prestatie-indicatoren](<?pagina=van-prestaties-naar-prestatie-indicatoren>) {#thema-3-van-prestaties-naar-prestatie-indicatoren}
 
 Hier wordt kwaliteit expliciet gemaakt. Prestaties worden uitgewerkt in indicatoren die laten zien waaraan goed handelen te herkennen is. Niveau speelt hier een centrale rol.
 
@@ -120,15 +110,15 @@ Hier wordt kwaliteit expliciet gemaakt. Prestaties worden uitgewerkt in indicato
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.markdown" aria-label="Bewerk Thema 4 – Van prestatie-indicatoren naar toetsing en beoordeling in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-4.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestatie-indicatoren-naar-toetsing-en-beoordeling.md" aria-label="Bewerk Thema 4 – Van prestatie-indicatoren naar toetsing en beoordeling in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-4.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.pzwl0n72cwar"></span>
 
-## [Thema 4 – Van prestatie-indicatoren naar toetsing en beoordeling](<van-prestatie-indicatoren-naar-toetsing-en-beoordeling/>) {#thema-4-van-prestatie-indicatoren-naar-toetsing-en-beoordeling}
+## [Thema 4 – Van prestatie-indicatoren naar toetsing en beoordeling](<?pagina=van-prestatie-indicatoren-naar-toetsing-en-beoordeling>) {#thema-4-van-prestatie-indicatoren-naar-toetsing-en-beoordeling}
 
 Dit thema vertaalt kwaliteit naar toetsing. Het maakt duidelijk hoe prestaties en indicatoren worden beoordeeld en hoe toetsing valide en transparant wordt ingericht.
 
@@ -147,15 +137,15 @@ Dit thema vertaalt kwaliteit naar toetsing. Het maakt duidelijk hoe prestaties e
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-samenhangend-curriculumontwerp.markdown" aria-label="Bewerk Thema 5 – Van toetsing naar samenhangend curriculumontwerp in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-5.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-samenhangend-curriculumontwerp.md" aria-label="Bewerk Thema 5 – Van toetsing naar samenhangend curriculumontwerp in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-5.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.rgsol8oti8n4"></span>
 
-## [Thema 5 – Van toetsing naar samenhangend curriculumontwerp](<van-prestaties-naar-samenhangend-curriculumontwerp/>) {#thema-5-van-toetsing-naar-samenhangend-curriculumontwerp}
+## [Thema 5 – Van toetsing naar samenhangend curriculumontwerp](<?pagina=van-prestaties-naar-samenhangend-curriculumontwerp>) {#thema-5-van-toetsing-naar-samenhangend-curriculumontwerp}
 
 Hier komt alles samen. De nadruk ligt op alignment en samenhang tussen doelen, onderwijs en toetsing.
 
@@ -174,15 +164,15 @@ Hier komt alles samen. De nadruk ligt op alignment en samenhang tussen doelen, o
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit.markdown" aria-label="Bewerk Thema 6 – Van curriculumontwerp naar cursus en onderwijsactiviteit in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-6.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit.md" aria-label="Bewerk Thema 6 – Van curriculumontwerp naar cursus en onderwijsactiviteit in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-6.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.godue6vlbsad"></span>
 
-## [Thema 6 – Van curriculumontwerp naar cursus en onderwijsactiviteit](<van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit/>) {#thema-6-van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit}
+## [Thema 6 – Van curriculumontwerp naar cursus en onderwijsactiviteit](<?pagina=van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit>) {#thema-6-van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit}
 
 Dit thema maakt de vertaalslag naar de praktijk. Hier wordt zichtbaar hoe het curriculum daadwerkelijk vorm krijgt in lessen, opdrachten en leeractiviteiten.
 
@@ -201,15 +191,15 @@ Dit thema maakt de vertaalslag naar de praktijk. Hier wordt zichtbaar hoe het cu
 
 </div>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculum-naar-verantwoording-en-borging.markdown" aria-label="Bewerk Thema 7 – Van curriculum naar verantwoording en borging in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/module.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculum-naar-verantwoording-en-borging.md" aria-label="Bewerk Thema 7 – Van curriculum naar verantwoording en borging in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/module.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.pp88ghexbb6t"></span>
 
-## [Thema 7 – Van curriculum naar verantwoording en borging](<van-curriculum-naar-verantwoording-en-borging/>) {#thema-7-van-curriculum-naar-verantwoording-en-borging}
+## [Thema 7 – Van curriculum naar verantwoording en borging](<?pagina=van-curriculum-naar-verantwoording-en-borging>) {#thema-7-van-curriculum-naar-verantwoording-en-borging}
 
 Dit thema sluit af met verantwoording en kwaliteitszorg. Hier wordt het curriculum onderbouwd en wordt uitgewerkt hoe kwaliteit structureel wordt bewaakt.
 

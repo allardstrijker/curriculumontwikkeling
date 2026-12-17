@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Van prestaties naar samenhangend curriculumontwerp"
-nav_label: "Van prestaties naar samenhangend curriculumontwerp"
-permalink: "/van-prestaties-naar-samenhangend-curriculumontwerp/index.html"
-order: 6
-icon: "/assets/navigatie/site-thema-5-detail.webp"
-topics: [{"href": "#hoe-toe-te-passen-in-het-onderwijs", "label": "Hoe toe te passen in het onderwijs", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-prestaties-naar-samenhangend-curriculumontwerp.markdown"}, {"href": "#formatieve-toets", "label": "Formatieve toets", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/van-prestaties-naar-samenhangend-curriculumontwerp.markdown"}]
----
-
 <span id="h.1mc3iz5zxmuq"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-samenhangend-curriculumontwerp.markdown" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-5-detail.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-prestaties-naar-samenhangend-curriculumontwerp.md" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-5-detail.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.jghjbmps0jns"></span>
 

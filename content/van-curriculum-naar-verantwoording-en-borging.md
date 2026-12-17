@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Van curriculum naar verantwoording en borging"
-nav_label: "Van curriculum naar verantwoording en borging"
-permalink: "/van-curriculum-naar-verantwoording-en-borging/index.html"
-order: 8
-icon: "/assets/navigatie/site-module.webp"
-topics: [{"href": "#hoe-toe-te-passen-in-het-onderwijs", "label": "Hoe toe te passen in het onderwijs", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/van-curriculum-naar-verantwoording-en-borging.markdown"}, {"href": "#formatieve-toets", "label": "Formatieve toets", "icon": "/assets/navigatie/prompts-toetsing.webp", "source": "content/van-curriculum-naar-verantwoording-en-borging.markdown"}]
----
-
 <span id="h.tbty3gyfuq41"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculum-naar-verantwoording-en-borging.markdown" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/module.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/van-curriculum-naar-verantwoording-en-borging.md" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/module.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.8jct8d3e55lg"></span>
 

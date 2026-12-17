@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Curriculum in context: macro, meso en micro"
-nav_label: "Curriculum in context: macro, meso en micro"
-permalink: "/curriculum-in-context-macro-meso-en-micro/index.html"
-order: 2
-icon: "/assets/navigatie/site-thema-1.webp"
-topics: [{"href": "#macro-meso-en-micro-de-basis-van-curriculumontwerp", "label": "Macro, meso en micro: de basis van curriculumontwerp", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/curriculum-in-context-macro-meso-en-micro.markdown"}, {"href": "#het-landelijk-opleidingsprofiel-als-uitgangspunt", "label": "Het landelijk opleidingsprofiel als uitgangspunt", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/curriculum-in-context-macro-meso-en-micro.markdown"}, {"href": "#opleidingsvisie-en-instellingsvisie-als-richtinggevers", "label": "Opleidingsvisie en instellingsvisie als richtinggevers", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/curriculum-in-context-macro-meso-en-micro.markdown"}, {"href": "#hoe-toe-te-passen-in-het-onderwijs", "label": "Hoe toe te passen in het onderwijs", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/curriculum-in-context-macro-meso-en-micro.markdown"}, {"href": "#opdracht", "label": "Opdracht", "icon": "/assets/navigatie/prompts-les.webp", "source": "content/curriculum-in-context-macro-meso-en-micro.markdown"}]
----
-
 <span id="h.vqtjg8kuf2kf"></span>
 
-<div class="image-text" markdown="1">
+<div class="image-text">
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/curriculum-in-context-macro-meso-en-micro.markdown" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/thema-1.webp" alt=""></a></figure>
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/curriculumontwikkeling/blob/main/content/curriculum-in-context-macro-meso-en-micro.md" aria-label="Bewerk Inleiding in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/thema-1.webp" alt=""></a></figure>
 
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.ohnpkgldze7o"></span>
 

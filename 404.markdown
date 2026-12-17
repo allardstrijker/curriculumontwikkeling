@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /404.html
+---
+<script>
+const root="/";
+const paths={"index.html": "startpagina", "curriculum-in-context-macro-meso-en-micro/index.html": "curriculum-in-context-macro-meso-en-micro", "curriculum-in-context-macro-meso-en-micro": "curriculum-in-context-macro-meso-en-micro", "van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties/index.html": "van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties", "van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties": "van-leerresultaten-naar-kerntaken-deeltaken-en-prestaties", "van-prestaties-naar-prestatie-indicatoren/index.html": "van-prestaties-naar-prestatie-indicatoren", "van-prestaties-naar-prestatie-indicatoren": "van-prestaties-naar-prestatie-indicatoren", "van-prestatie-indicatoren-naar-toetsing-en-beoordeling/index.html": "van-prestatie-indicatoren-naar-toetsing-en-beoordeling", "van-prestatie-indicatoren-naar-toetsing-en-beoordeling": "van-prestatie-indicatoren-naar-toetsing-en-beoordeling", "van-prestaties-naar-samenhangend-curriculumontwerp/index.html": "van-prestaties-naar-samenhangend-curriculumontwerp", "van-prestaties-naar-samenhangend-curriculumontwerp": "van-prestaties-naar-samenhangend-curriculumontwerp", "van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit/index.html": "van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit", "van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit": "van-curriculumontwerp-naar-cursus-en-onderwijsactiviteit", "van-curriculum-naar-verantwoording-en-borging/index.html": "van-curriculum-naar-verantwoording-en-borging", "van-curriculum-naar-verantwoording-en-borging": "van-curriculum-naar-verantwoording-en-borging", "homepage/index.html": "startpagina", "homepage": "startpagina"};
+const path=decodeURIComponent(location.pathname.slice(root.length)).replace(/\/$/,'');
+if(Object.hasOwn(paths,path))location.replace(root+'?pagina='+encodeURIComponent(paths[path])+location.hash);
+</script>
+<p>Pagina niet gevonden. <a href="/">Naar de startpagina</a></p>
