@@ -1,0 +1,9 @@
+title: "Curriculumontwikkeling HBO"
+subtitle: "Module voor docenten"
+repository: allardstrijker/curriculumontwikkeling
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+exclude: [README.md]
